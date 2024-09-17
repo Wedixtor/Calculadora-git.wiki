@@ -38,7 +38,7 @@ Ejemplos:
 resultado = multiplier(4, 7)
 print(resultado)  # Salida: 28
 
-4. División (Dividedanger)
+## 4. División (Dividedanger)
 Descripción: La función dividedanger divide el primer valor entre el segundo valor y maneja casos de división por cero.
 Nombre de la Función: dividedanger
 
