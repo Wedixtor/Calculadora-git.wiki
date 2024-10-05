@@ -27,3 +27,9 @@ Repositorio del Proyecto: [[Enlace al Repositorio](https://github.com/Wedixtor/C
 Documentación Adicional: La wiki del proyecto proporciona guías detalladas sobre cómo instalar y usar la calculadora.
 Foros y Comunidad: Únete a los foros o comunidades relacionadas para discutir sobre el proyecto y obtener ayuda de otros usuarios y desarrolladores.
 Contacto: Para consultas directas o asistencia, contacta a los mantenedores del proyecto a través del correo electrónico o en el canal de chat [Slack](https://github.com/Wedixtor/Calculadora-git).
+
+Pipeline de CI/CD:
+
+GitHub Actions: Build and Package Este pipeline de GitHub Actions está configurado para automatizar el proceso de construcción, pruebas y empaquetado de la aplicación Python. Se ejecuta en un entorno Ubuntu y sigue los siguientes pasos:
+
+-Checkout del código: Clona el repositorio en el entorno de ejecución. -Configuración de Python: Establece Python 3.12 como la versión a utilizar. -Instalación de dependencias: Instala las dependencias necesarias. -Instalación de herramientas de construcción: Instala setuptools y wheel para el empaquetado. -Ejecución de pruebas: Ejecuta pruebas automáticas usando pytest. -Empaquetado de la aplicación: Construye los archivos de distribución (sdist y bdist_wheel) usando setup.py. -Carga del paquete como artefacto: Sube el paquete generado como un artefacto para su descarga posterior.
