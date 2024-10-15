@@ -16,13 +16,15 @@ Características Destacadas:
 - Interfaz de Usuario Sencilla: Incluye botones para cada operación y una pantalla para mostrar los resultados.
 
 
-Cómo Contribuir
+Cómo Contribuir: 
+
 - Revisar el Código: Puedes revisar el código fuente disponible en el repositorio para entender cómo se implementan las funcionalidades.
 - Reportar Errores: Si encuentras errores o problemas, por favor, crea un issue en el repositorio con detalles del problema.
 - Sugerir Mejoras: Si tienes ideas para nuevas funcionalidades o mejoras, siéntete libre de abrir un pull request o crear un issue con tu propuesta.
 - Contribuir con Código: Si deseas contribuir con código, por favor, sigue las directrices de contribución disponibles en el repositorio y asegúrate de probar tus cambios antes de enviar un pull request.
 
-Dónde Encontrar Más Ayuda
+Dónde Encontrar Más Ayuda: 
+
 Repositorio del Proyecto: [[Enlace al Repositorio](https://github.com/Wedixtor/Calculadora-git)](https://github.com/Wedixtor/Calculadora-git) – Aquí puedes acceder al código fuente, documentación adicional y colaborar con el proyecto.
 Documentación Adicional: La wiki del proyecto proporciona guías detalladas sobre cómo instalar y usar la calculadora.
 Foros y Comunidad: Únete a los foros o comunidades relacionadas para discutir sobre el proyecto y obtener ayuda de otros usuarios y desarrolladores.
